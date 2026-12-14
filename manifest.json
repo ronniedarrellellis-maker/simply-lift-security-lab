@@ -1,0 +1,25 @@
+{
+  "id": "/simply-lift-security-lab/",
+  "name": "Simply Lift Security Lab",
+  "short_name": "Simply Lift Security Lab",
+  "description": "Less tracking. More lifting.",
+  "start_url": "/simply-lift-security-lab/",
+  "scope": "/simply-lift-security-lab/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
